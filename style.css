@@ -22,13 +22,13 @@ body{
 
 }
 h1{
-  color: rgba(128, 0, 255, 0.797);
+  color: rgba(0, 255, 38, 0.723);
 }
 button{
   padding: 10px 20px;
   font-size: 16px;
   color: white;
-  background-color: rgba(128, 0, 255, 0.797);
+  background-color: rgba(0, 255, 38, 0.723);
   border: none;
   border-radius: 5px;
   cursor: pointer;
